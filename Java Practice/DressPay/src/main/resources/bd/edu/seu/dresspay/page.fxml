@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.dresspay.pageController">
+   <children>
+      <Label layoutX="237.0" layoutY="50.0" text="SEU PAY">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <Label layoutX="106.0" layoutY="117.0" text="Login">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+      <TextField fx:id="loginPhone" layoutX="55.0" layoutY="159.0" promptText="Mobile" />
+      <TextField fx:id="loginPin" layoutX="55.0" layoutY="209.0" promptText="Pin" />
+      <Button layoutX="104.0" layoutY="258.0" mnemonicParsing="false" onAction="#doLogin" text="Login" />
+      <Label layoutX="356.0" layoutY="126.0" text="Register">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+      <TextField fx:id="registerPhone" layoutX="312.0" layoutY="211.0" promptText="Mobile" />
+      <TextField fx:id="registerPin" layoutX="312.0" layoutY="261.0" promptText="Pin" />
+      <Button layoutX="361.0" layoutY="310.0" mnemonicParsing="false" onAction="#doRegistration" text="Register" />
+      <TextField fx:id="registerName" layoutX="312.0" layoutY="172.0" promptText="Name" />
+   </children>
+</AnchorPane>

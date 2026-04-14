@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="670.0" prefWidth="931.0" style="-fx-background-color: #f5f7fa;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.Employee.EmployeeDeshboard.Features.employeeDeliveryController">
+   <children>
+      <!-- Header Section -->
+      <VBox layoutX="0.0" layoutY="0.0" prefWidth="800.0" spacing="20.0" style="-fx-padding: 20;">
+         <Text strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-fill: #2c3e50;" text="Delivery Schedules">
+            <font>
+               <Font name="System Bold" size="28.0" />
+            </font>
+         </Text>
+
+         <!-- Filter and Status Controls -->
+         <HBox spacing="10.0" style="-fx-padding: 0 0 10 0;">
+            <Button style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold;" text="Refresh" />
+            <Button style="-fx-background-color: #9b59b6; -fx-text-fill: white; -fx-font-weight: bold;" text="Today's Deliveries" />
+         </HBox>
+      </VBox>
+
+      <!-- Delivery Table View -->
+      <TableView fx:id="pickupDataTable1" layoutX="22.0" layoutY="120.0" onMouseClicked="#modify" prefHeight="403.0" prefWidth="731.0" style="-fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);">
+         <columns>
+            <TableColumn fx:id="coNo1" prefWidth="50.0" style="-fx-alignment: CENTER;" text="No" />
+            <TableColumn fx:id="colTrack1" prefWidth="130.0" style="-fx-alignment: CENTER;" text="Tracking No" />
+            <TableColumn fx:id="colName1" prefWidth="150.0" style="-fx-alignment: CENTER_LEFT;" text="Receiver" />
+            <TableColumn fx:id="colWeight1" prefWidth="80.0" style="-fx-alignment: CENTER;" text="Weight" />
+            <TableColumn fx:id="colAdress1" prefWidth="200.0" style="-fx-alignment: CENTER_LEFT;" text="Delivery Address" />
+            <TableColumn fx:id="colStatus1" prefWidth="120.0" style="-fx-alignment: CENTER;" text="Status">
+               <style>
+                  <Font name="System Bold" size="12.0" />
+               </style>
+            </TableColumn>
+            <TableColumn fx:id="colAction1" prefWidth="100.0" style="-fx-alignment: CENTER;" text="Actions" />
+         </columns>
+         <style>
+            -fx-background-color: white;
+            -fx-background-radius: 5;
+            -fx-padding: 5;
+         </style>
+      </TableView>
+
+      <!-- Action Buttons -->
+      <HBox alignment="CENTER" layoutX="252.0" layoutY="536.0" spacing="20.0">
+         <Button fx:id="deliver" minWidth="67.0" mnemonicParsing="false" onAction="#deliver" prefHeight="40.0" prefWidth="67.0" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-min-width: 150; -fx-min-height: 40;" text="Deliver" />
+         <Button fx:id="cancle" mnemonicParsing="false" onAction="#Cancle" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-min-width: 150; -fx-min-height: 40;" text="Cancel" />
+      </HBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="646.0" prefWidth="738.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.practiceproject.Controller.homePageController">
+   <children>
+      <TextField fx:id="ProdunctPrice" layoutX="44.0" layoutY="32.0" promptText="Price" />
+      <ComboBox fx:id="chooseSize" layoutX="42.0" layoutY="76.0" prefWidth="150.0" />
+      <ColorPicker fx:id="chooseColour" layoutX="43.0" layoutY="120.0" prefHeight="25.0" prefWidth="149.0" />
+      <Slider fx:id="range" layoutX="44.0" layoutY="165.0" prefHeight="14.0" prefWidth="150.0" />
+      <DatePicker fx:id="birthday" layoutX="38.0" layoutY="197.0" prefHeight="25.0" prefWidth="159.0" />
+      <Spinner fx:id="quantity" layoutX="38.0" layoutY="242.0" prefHeight="25.0" prefWidth="159.0" />
+      <RadioButton fx:id="yes" layoutX="40.0" layoutY="297.0" mnemonicParsing="false" text="Yes">
+         <toggleGroup>
+            <ToggleGroup fx:id="ok" />
+         </toggleGroup>
+         <font>
+            <Font size="16.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="no" layoutX="106.0" layoutY="298.0" mnemonicParsing="false" text="No" toggleGroup="$ok">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </RadioButton>
+      <CheckBox fx:id="enable" layoutX="42.0" layoutY="340.0" mnemonicParsing="false" text="Buy it">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </CheckBox>
+      <TableView fx:id="productDataTable" layoutX="298.0" layoutY="65.0" prefHeight="291.0" prefWidth="301.0">
+        <columns>
+          <TableColumn fx:id="Colchoice" prefWidth="75.0" text="Choice" />
+          <TableColumn fx:id="ColBirthday" prefWidth="75.0" text="Birthday" />
+            <TableColumn fx:id="ColQuantity" prefWidth="75.0" text="Quantity" />
+            <TableColumn fx:id="ColPrice" prefWidth="75.0" text="Price" />
+        </columns>
+      </TableView>
+      <Button layoutX="40.0" layoutY="399.0" mnemonicParsing="false" onAction="#Insert" text="Insert" />
+      <Button layoutX="105.0" layoutY="456.0" mnemonicParsing="false" onAction="#Scene2" text="Scene2" />
+      <Button layoutX="110.0" layoutY="399.0" mnemonicParsing="false" onAction="#Update" text="Update" />
+      <Button layoutX="194.0" layoutY="399.0" mnemonicParsing="false" onAction="#Delete" text="Delete" />
+   </children>
+</AnchorPane>

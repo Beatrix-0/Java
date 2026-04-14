@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.ct1.admissionFormController">
+   <children>
+      <TextField fx:id="username" layoutX="67.0" layoutY="52.0" promptText="Name" />
+      <PasswordField fx:id="password" layoutX="67.0" layoutY="98.0" promptText="Password" />
+      <ChoiceBox fx:id="subjectChoice" layoutX="67.0" layoutY="142.0" prefWidth="150.0" />
+      <RadioButton fx:id="male" layoutX="69.0" layoutY="192.0" mnemonicParsing="false" onAction="#gender" text="Male">
+         <toggleGroup>
+            <ToggleGroup fx:id="sameGroup" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="female" layoutX="153.0" layoutY="192.0" mnemonicParsing="false" onAction="#gender" text="Female" toggleGroup="$sameGroup" />
+      <TextArea fx:id="description" layoutX="67.0" layoutY="216.0" prefHeight="91.0" prefWidth="150.0" />
+      <CheckBox fx:id="checkPaper" layoutX="67.0" layoutY="318.0" mnemonicParsing="false" onAction="#agree" text="I agree to admit SEU">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <Button layoutX="112.0" layoutY="346.0" mnemonicParsing="false" onAction="#finalSign" text="Submit" />
+      <Separator layoutX="260.0" layoutY="57.0" orientation="VERTICAL" prefHeight="280.0" prefWidth="0.0" />
+      <ListView fx:id="allData" layoutX="277.0" layoutY="55.0" prefHeight="326.0" prefWidth="307.0" />
+   </children>
+</AnchorPane>

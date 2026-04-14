@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="586.0" prefWidth="731.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.Employee.EmployeeDeshboard.Features.employeePickupController">
+   <children>
+      <TableView fx:id="pickupDataTable" layoutX="6.0" layoutY="183.0" onMouseClicked="#modify" prefHeight="298.0" prefWidth="719.0">
+         <columns>
+            <TableColumn fx:id="coNo" prefWidth="25.0" text="No" />
+            <TableColumn fx:id="colTrack" prefWidth="109.0" text="Tracking No" />
+            <TableColumn fx:id="colName" prefWidth="116.0" text="Receiver's Name" />
+            <TableColumn fx:id="colWeight" prefWidth="97.0" text="Weight" />
+            <TableColumn fx:id="colAdress" prefWidth="192.0" text="Receiver's Adress" />
+            <TableColumn fx:id="colStatus" prefWidth="104.0" text="Current Status" />
+            <TableColumn fx:id="colAction" prefWidth="74.0" text="Action" />
+         </columns>
+      </TableView>
+      <Text layoutX="229.0" layoutY="108.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pickup Schedules">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Text>
+      <Button fx:id="pickup" layoutX="254.0" layoutY="492.0" mnemonicParsing="false" onAction="#Pickup" text="Pickup" visible="false" />
+      <Button fx:id="cancle" layoutX="323.0" layoutY="492.0" mnemonicParsing="false" onAction="#Cancle" text="Cancle" visible="false" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="599.0" prefWidth="731.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.User.userDeshboard.Features.userCourierController">
+   <children>
+      <TextField fx:id="Number" layoutX="270.0" layoutY="179.0" prefHeight="38.0" prefWidth="208.0" promptText="Receiver's Phone Number" />
+      <TextField fx:id="Name" layoutX="269.0" layoutY="122.0" prefHeight="31.0" prefWidth="208.0" promptText="Receiver's Name" />
+      <ComboBox fx:id="SelectZone" layoutX="273.0" layoutY="252.0" prefHeight="25.0" prefWidth="208.0" promptText="Zone" AnchorPane.topAnchor="252.0" />
+      <Slider fx:id="weight" layoutX="278.0" layoutY="421.0" onMouseReleased="#weightMove" prefHeight="14.0" prefWidth="208.0" />
+      <Label layoutX="261.0" layoutY="40.0" text="Receivers Details">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="274.0" layoutY="229.0" text="Pickup Zone: ">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="277.0" layoutY="402.0" text="Courier Weight">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Button layoutX="355.0" layoutY="454.0" mnemonicParsing="false" onAction="#Submit" text="Submit" />
+      <TextArea fx:id="Adress" layoutX="272.0" layoutY="309.0" prefHeight="75.0" prefWidth="208.0" promptText="Enter Full Address" />
+      <Label layoutX="271.0" layoutY="99.0" text="Receiver's Name: ">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="270.0" layoutY="162.0" text="Receiver's Phone: ">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="274.0" layoutY="290.0" text="Receiver's Address:: ">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label fx:id="amount" layoutX="455.0" layoutY="405.0" text="0.0" />
+   </children>
+</AnchorPane>

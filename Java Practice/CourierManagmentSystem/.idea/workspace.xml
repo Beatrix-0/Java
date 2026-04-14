@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="70b51aae-8e39-47bf-afc8-fc199ed3f53a" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FxmlFile" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2xU8qLVB8hzPeukNvutfdy9vMBa" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloApplication.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Work/University/Java/CourierManagmentSystem(Changed)",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "fileTemplates",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Work\University\Java\CourierManagmentSystem\src\main\resources\bd\edu\seu\couriermanagmentsystem" />
+      <recent name="D:\Work\University\Java\CourierManagmentSystem\src\main\resources\bd\edu\seu\couriermanagmentsystem\ tempDirectory" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="bd.edu.seu.couriermanagmentsystem" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fdfe4dae3a2d-intellij.indexing.shared.core-IU-243.22562.218" />
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-IU-243.22562.218" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="70b51aae-8e39-47bf-afc8-fc199ed3f53a" name="Changes" comment="" />
+      <created>1747981482721</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1747981482721</updated>
+      <workItem from="1747981484023" duration="5007000" />
+      <workItem from="1747987804705" duration="1911000" />
+      <workItem from="1747990156327" duration="2494000" />
+      <workItem from="1747993070140" duration="323000" />
+      <workItem from="1747993525574" duration="1643000" />
+      <workItem from="1747996339182" duration="40000" />
+      <workItem from="1747996402430" duration="46000" />
+      <workItem from="1747996667938" duration="34000" />
+      <workItem from="1747997121311" duration="4651000" />
+      <workItem from="1748002167197" duration="7874000" />
+      <workItem from="1748012519937" duration="7597000" />
+      <workItem from="1748164084944" duration="4000" />
+      <workItem from="1748168411598" duration="6404000" />
+      <workItem from="1748186489156" duration="5668000" />
+      <workItem from="1748196968262" duration="70000" />
+      <workItem from="1748197049700" duration="286000" />
+      <workItem from="1748197481688" duration="388000" />
+      <workItem from="1748198293567" duration="7000" />
+      <workItem from="1748198458264" duration="206000" />
+      <workItem from="1748198783095" duration="158000" />
+      <workItem from="1748199013542" duration="708000" />
+      <workItem from="1748199759584" duration="20000" />
+      <workItem from="1748199907080" duration="787000" />
+      <workItem from="1748200738105" duration="716000" />
+      <workItem from="1748201468735" duration="509000" />
+      <workItem from="1748201990261" duration="20000" />
+      <workItem from="1748202022388" duration="223000" />
+      <workItem from="1748202481584" duration="2184000" />
+      <workItem from="1748204801746" duration="1159000" />
+      <workItem from="1748206070087" duration="343000" />
+      <workItem from="1748244241459" duration="381000" />
+      <workItem from="1748246346795" duration="915000" />
+      <workItem from="1748259138075" duration="373000" />
+      <workItem from="1748259588994" duration="508000" />
+      <workItem from="1748260115596" duration="276000" />
+      <workItem from="1748260415217" duration="31000" />
+      <workItem from="1748260827514" duration="25000" />
+      <workItem from="1748260860366" duration="18000" />
+      <workItem from="1748260890167" duration="7437000" />
+      <workItem from="1748327702365" duration="127000" />
+      <workItem from="1748328208888" duration="264000" />
+      <workItem from="1748328494056" duration="789000" />
+      <workItem from="1748329312951" duration="367000" />
+      <workItem from="1748329697011" duration="6079000" />
+      <workItem from="1748365459053" duration="305000" />
+      <workItem from="1748365939100" duration="1442000" />
+      <workItem from="1748369609101" duration="9000" />
+      <workItem from="1748369684677" duration="17000" />
+      <workItem from="1748943100497" duration="16000" />
+      <workItem from="1748943181011" duration="12000" />
+      <workItem from="1748952153402" duration="676000" />
+      <workItem from="1749216846160" duration="1005000" />
+      <workItem from="1749217871853" duration="45000" />
+      <workItem from="1749217929923" duration="89000" />
+      <workItem from="1749218103228" duration="80000" />
+      <workItem from="1749218190661" duration="558000" />
+      <workItem from="1749218831781" duration="1323000" />
+      <workItem from="1749220196125" duration="46000" />
+      <workItem from="1749220255119" duration="1280000" />
+      <workItem from="1749235218955" duration="1864000" />
+      <workItem from="1749237251324" duration="98000" />
+      <workItem from="1749237357743" duration="2867000" />
+      <workItem from="1749282105720" duration="4000" />
+      <workItem from="1749308329423" duration="2000" />
+      <workItem from="1749313799728" duration="1582000" />
+      <workItem from="1749318763731" duration="153000" />
+      <workItem from="1749319006661" duration="442000" />
+      <workItem from="1749319459655" duration="190000" />
+      <workItem from="1749319793430" duration="570000" />
+      <workItem from="1749320373980" duration="101000" />
+      <workItem from="1749320801972" duration="141000" />
+      <workItem from="1749320960177" duration="528000" />
+      <workItem from="1749321497628" duration="3610000" />
+      <workItem from="1749325992284" duration="1142000" />
+      <workItem from="1749327165038" duration="8000" />
+      <workItem from="1749327181610" duration="23000" />
+      <workItem from="1749327211180" duration="333000" />
+      <workItem from="1749327564813" duration="526000" />
+      <workItem from="1749328166061" duration="349000" />
+      <workItem from="1749351540713" duration="1697000" />
+      <workItem from="1749353374030" duration="26000" />
+      <workItem from="1749353445834" duration="3581000" />
+      <workItem from="1749357312454" duration="66000" />
+      <workItem from="1749357394686" duration="47000" />
+      <workItem from="1749357478511" duration="43000" />
+      <workItem from="1749357622879" duration="148000" />
+      <workItem from="1749357786560" duration="1079000" />
+      <workItem from="1749358991989" duration="342000" />
+      <workItem from="1749359350343" duration="155000" />
+      <workItem from="1749359527688" duration="60000" />
+      <workItem from="1749359612678" duration="1399000" />
+      <workItem from="1749361022209" duration="9069000" />
+      <workItem from="1749371963299" duration="10835000" />
+      <workItem from="1749400118831" duration="1741000" />
+      <workItem from="1749404032269" duration="166000" />
+      <workItem from="1749406405803" duration="33000" />
+      <workItem from="1749408056133" duration="2679000" />
+      <workItem from="1749410804877" duration="548000" />
+      <workItem from="1749411441168" duration="1195000" />
+      <workItem from="1749412672662" duration="16000" />
+      <workItem from="1749412713899" duration="7204000" />
+      <workItem from="1749447467439" duration="1196000" />
+      <workItem from="1749450943733" duration="185000" />
+      <workItem from="1749473836160" duration="12000" />
+      <workItem from="1749474348807" duration="26000" />
+      <workItem from="1749475599427" duration="81000" />
+      <workItem from="1749475729488" duration="38000" />
+      <workItem from="1749476140248" duration="3000" />
+      <workItem from="1749495327951" duration="20000" />
+      <workItem from="1749503617902" duration="33000" />
+      <workItem from="1749506738787" duration="6000" />
+      <workItem from="1749553880506" duration="4000" />
+      <workItem from="1749554612634" duration="20000" />
+      <workItem from="1776192779776" duration="322000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

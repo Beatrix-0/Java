@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="601.0" prefWidth="731.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.Admin.AdminDeshboard.Features.adminCourierStatusController">
+   <children>
+      <TableView fx:id="courierDataTable" layoutX="4.0" layoutY="196.0" prefHeight="317.0" prefWidth="725.0">
+         <columns>
+            <TableColumn fx:id="colNo" prefWidth="25.0" text="No" />
+            <TableColumn fx:id="colTrack" prefWidth="84.0" text="Tracking No" />
+            <TableColumn fx:id="colName" prefWidth="112.0" text="Receiver's Name" />
+            <TableColumn fx:id="colNumber" prefWidth="95.0" text="Number" />
+            <TableColumn fx:id="colZone" prefWidth="90.0" text="Pickup Zone" />
+            <TableColumn fx:id="colAddress" prefWidth="166.0" text="Receiver's Adress" />
+            <TableColumn fx:id="colWeight" minWidth="0.0" prefWidth="73.0" text="Weight" />
+            <TableColumn fx:id="colStatus" prefWidth="90.0" text="Status" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

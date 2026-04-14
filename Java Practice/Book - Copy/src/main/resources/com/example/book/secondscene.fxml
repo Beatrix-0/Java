@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="426.0" prefWidth="634.0" style="-fx-background-color: pink;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.book.Controller.SecondSceneController">
+   <children>
+      <TextField fx:id="searchField" layoutX="168.0" layoutY="56.0" prefHeight="26.0" prefWidth="246.0" />
+      <TableView fx:id="bookTabel" layoutX="132.0" layoutY="130.0" prefHeight="200.0" prefWidth="438.0">
+        <columns>
+          <TableColumn fx:id="colBook" prefWidth="185.6000213623047" text="Book" />
+          <TableColumn fx:id="colAuthor" prefWidth="147.199951171875" text="Author" />
+            <TableColumn fx:id="colPrice" prefWidth="104.00003662109373" text="price" />
+        </columns>
+      </TableView>
+      <Button layoutX="489.0" layoutY="57.0" mnemonicParsing="false" onAction="#backEvent" text="Back" />
+   </children>
+</AnchorPane>

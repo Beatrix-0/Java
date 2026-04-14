@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="670.0" prefWidth="930.0" style="-fx-background-color: #f5f5f5;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.User.userDeshboard.Features.userUpdateController">
+   <children>
+
+      <!-- Form Title -->
+      <Label layoutX="219.0" layoutY="122.0" style="-fx-text-fill: #2c3e50;" text="Update Profile Information">
+         <font>
+            <Font name="System Bold" size="28.0" />
+         </font>
+      </Label>
+
+      <!-- Form Fields -->
+      <GridPane hgap="15" layoutX="140.0" layoutY="198.0" vgap="15">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="100.0" prefWidth="150.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="100.0" prefWidth="350.0" />
+         </columnConstraints>
+
+         <!-- User Name -->
+         <Label style="-fx-text-fill: #2c3e50;" text="Full Name:" GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Label>
+         <TextField fx:id="userName" prefHeight="40.0" promptText="Enter your full name" style="-fx-background-radius: 5;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+         <!-- Date of Birth -->
+         <Label style="-fx-text-fill: #2c3e50;" text="Date of Birth:" GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Label>
+         <DatePicker fx:id="birthday" prefHeight="40.0" promptText="Select your birth date" style="-fx-background-radius: 5;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+         <!-- Phone Number -->
+         <Label style="-fx-text-fill: #2c3e50;" text="Phone Number:" GridPane.columnIndex="0" GridPane.rowIndex="2">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Label>
+         <TextField fx:id="mobile" prefHeight="40.0" promptText="Enter your phone number" style="-fx-background-radius: 5;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+         <!-- Address -->
+         <Label style="-fx-text-fill: #2c3e50;" text="Address:" GridPane.columnIndex="0" GridPane.rowIndex="3">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Label>
+         <TextArea fx:id="adress" prefHeight="100.0" promptText="Enter your full address" style="-fx-background-radius: 5;" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+      </GridPane>
+
+      <!-- Update Button -->
+      <Button layoutX="394.0" layoutY="482.0" mnemonicParsing="false" onAction="#update" prefHeight="40.0" prefWidth="174.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-background-radius: 5; -fx-font-weight: bold; -fx-cursor: hand;" text="Update Profile" textAlignment="CENTER">
+         <font>
+            <Font size="14.0" />
+         </font>
+         <padding>
+            <Insets bottom="10.0" left="30.0" right="30.0" top="10.0" />
+         </padding>
+      </Button>
+   </children>
+</AnchorPane>

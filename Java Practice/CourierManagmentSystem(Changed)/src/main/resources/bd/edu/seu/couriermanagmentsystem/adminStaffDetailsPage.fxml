@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="613.0" prefWidth="734.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.Admin.AdminDeshboard.Features.adminStaffDetailsController">
+   <children>
+      <TableView fx:id="staffApprovalDataTable1" layoutX="65.0" layoutY="164.0" prefHeight="303.0" prefWidth="629.0">
+         <columns>
+            <TableColumn fx:id="colNo1" prefWidth="25.0" text="No" />
+            <TableColumn fx:id="colName1" prefWidth="86.0" text="Name" />
+            <TableColumn fx:id="colEmail1" prefWidth="118.0" text="Email" />
+            <TableColumn fx:id="colPhone1" prefWidth="103.0" text="Phone" />
+            <TableColumn fx:id="colAddress1" prefWidth="127.0" text="Address" />
+            <TableColumn fx:id="colZone1" prefWidth="92.0" text="Work Location" />
+            <TableColumn fx:id="colStatus1" prefWidth="77.0" text="Status" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

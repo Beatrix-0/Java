@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="670.0" prefWidth="930.0" style="-fx-background-color: #f5f6fa;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.Admin.AdminDeshboard.Features.adminMoneyTransactionController">
+   <children>
+      <!-- Header Section -->
+      <Label layoutX="20.0" layoutY="20.0" style="-fx-text-fill: #2c3e50;" text="Payment Logs">
+         <font>
+            <Font name="System Bold" size="32.0" />
+         </font>
+      </Label>
+      <Button layoutX="20.0" layoutY="80.0" onAction="#approveAll" prefHeight="37.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;" text="Approve All" />
+      <Button layoutX="127.0" layoutY="80.0" onAction="#approve" prefHeight="37.0" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;" text="Approve" />
+      <Label layoutX="20.0" layoutY="141.0" style="-fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Pending Payments">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TableView fx:id="pickupDataTable" layoutX="20.0" layoutY="176.0" onMouseClicked="#modify" prefHeight="392.0" prefWidth="450.0" style="-fx-background-color: white; -fx-border-radius: 5; -fx-background-radius: 5; -fx-border-color: #dcdde1; -fx-border-width: 1;">
+         <columns>
+            <TableColumn fx:id="coNo" prefWidth="50.0" style="-fx-alignment: CENTER;" text="No" />
+            <TableColumn fx:id="colTrack" prefWidth="150.0" style="-fx-alignment: CENTER;" text="Tracking No" />
+            <TableColumn fx:id="colCollect" prefWidth="150.0" style="-fx-alignment: CENTER_RIGHT;" text="Collect Amount" />
+            <TableColumn fx:id="colStatus" prefWidth="100.0" style="-fx-alignment: CENTER;" text="Status" />
+         </columns>
+      </TableView>
+      <Label layoutX="475.0" layoutY="141.0" style="-fx-text-fill: #2c3e50; -fx-font-weight: bold;" text="Completed Payments">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TableView fx:id="pickupDataTable1" layoutX="475.0" layoutY="176.0" prefHeight="392.0" prefWidth="450.0" style="-fx-background-color: white; -fx-border-radius: 5; -fx-background-radius: 5; -fx-border-color: #dcdde1; -fx-border-width: 1;">
+         <columns>
+            <TableColumn fx:id="coNo1" prefWidth="50.0" style="-fx-alignment: CENTER;" text="No" />
+            <TableColumn fx:id="colTrack1" prefWidth="150.0" style="-fx-alignment: CENTER;" text="Tracking No" />
+            <TableColumn fx:id="colCollect1" prefWidth="150.0" style="-fx-alignment: CENTER_RIGHT;" text="Collect Amount" />
+            <TableColumn fx:id="colStatus1" prefWidth="100.0" style="-fx-alignment: CENTER;" text="Status" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

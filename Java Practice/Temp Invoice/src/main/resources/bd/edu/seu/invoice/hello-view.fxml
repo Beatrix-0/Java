@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="bd.edu.seu.invoice.HelloController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Invoice Generator" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Customer Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="customerNameField" promptText="Enter customer name" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Invoice Date:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="invoiceDateField" promptText="YYYY-MM-DD" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Item Description:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="itemDescField" promptText="Enter item description" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Item Price:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="itemPriceField" promptText="Enter item price" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Button text="Generate PDF Invoice" onAction="#onGeneratePDFClick" />
+
+    <Label fx:id="statusLabel" text="" style="-fx-text-fill: green;" />
+</VBox>

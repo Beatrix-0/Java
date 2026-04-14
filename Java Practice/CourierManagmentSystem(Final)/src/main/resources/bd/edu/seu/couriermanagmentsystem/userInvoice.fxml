@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="670.0" prefWidth="1150.0" style="-fx-background-color: #f5f5f5;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.User.userDeshboard.Features.userInvoiceController">
+   <children>
+      <!-- Header Section -->
+      <VBox alignment="CENTER" layoutX="216.0" layoutY="20.0" prefWidth="800.0" spacing="10.0">
+         <Label style="-fx-text-fill: #2c3e50;" text="INVOICE">
+            <font>
+               <Font name="System Bold" size="36.0" />
+            </font>
+         </Label>
+         <Line endX="300.0" stroke="#3498db" strokeWidth="2.0" />
+      </VBox>
+
+      <!-- Invoice Details Section -->
+      <VBox layoutX="366.0" layoutY="120.0" spacing="15.0">
+         <HBox spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Tracking Number:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text1" style="-fx-text-fill: #2c3e50;" text="TRK123456">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+
+         <HBox spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Receiver Name:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text2" style="-fx-text-fill: #2c3e50;" text="John Doe">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+
+         <HBox spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Phone Number:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text3" style="-fx-text-fill: #2c3e50;" text="+1234567890">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+
+         <HBox spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Pickup Zone:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text4" style="-fx-text-fill: #2c3e50;" text="Downtown">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+
+         <HBox spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Delivery Address:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text5" style="-fx-text-fill: #2c3e50;" text="123 Main St, Apt 4B">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+
+         <HBox spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Weight:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text6" style="-fx-text-fill: #2c3e50;" text="2.5 kg">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+
+         <HBox spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Invoice Date:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text7" style="-fx-text-fill: #2c3e50;" text="2023-11-15">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+
+         <HBox prefHeight="0.0" prefWidth="80.0" spacing="20.0">
+            <Label minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Item Price:">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="text8" style="-fx-text-fill: #2c3e50;" text="25.00tk">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </HBox>
+      </VBox>
+      <Label layoutX="452.0" layoutY="490.0" style="-fx-text-fill: #3498db;" text="Thank you for using our service!">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Button layoutX="395.0" layoutY="535.0" mnemonicParsing="false" onAction="#download" prefHeight="45.0" prefWidth="167.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;" text="Download Invoice">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="574.0" layoutY="535.0" mnemonicParsing="false" onAction="#back" prefHeight="45.0" prefWidth="167.0" style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;" text="Back to Dashboard">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Label layoutX="365.0" layoutY="436.0" minWidth="180.0" style="-fx-text-fill: #7f8c8d; -fx-font-weight: bold;" text="Item Description:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="text9" layoutX="565.0" layoutY="435.0" style="-fx-text-fill: #2c3e50;" text="Dress">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

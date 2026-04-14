@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="593.0" prefWidth="722.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.couriermanagmentsystem.User.userDeshboard.Features.userInvoiceController">
+   <children>
+      <Button layoutX="213.0" layoutY="167.0" mnemonicParsing="false" onAction="#back" text="Back" />
+   </children>
+</AnchorPane>

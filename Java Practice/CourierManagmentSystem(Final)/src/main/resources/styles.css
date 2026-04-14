@@ -1,0 +1,82 @@
+/* styles.css - For Courier Management System Work Logs */
+
+/* Root and Background Styles */
+.root {
+    -fx-background-color: #f5f5f5;
+    -fx-padding: 20;
+}
+
+/* Text Styles */
+.header-text {
+    -fx-fill: #2c3e50;
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-font-family: "System";
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 2, 0.5, 0, 1);
+}
+
+.section-header {
+    -fx-fill: #3498db;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-font-family: "System";
+}
+
+/* Table Styles */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #ddd;
+    -fx-border-width: 1;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #3498db;
+    -fx-background-radius: 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #2980b9;
+}
+
+.table-view .table-cell {
+    -fx-padding: 8 5 8 5;
+    -fx-border-width: 0 0 0 0;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.table-row-cell {
+    -fx-cell-size: 40px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f9f9f9;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+/* Scrollbar Styles */
+.table-view .scroll-bar:horizontal .thumb,
+.table-view .scroll-bar:vertical .thumb {
+    -fx-background-color: #95a5a6;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+}
+
+/* Column Specific Styles */
+.no-column {
+    -fx-alignment: CENTER;
+}
+
+.status-column {
+    -fx-alignment: CENTER;
+}
